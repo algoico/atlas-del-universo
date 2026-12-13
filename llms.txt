@@ -1,0 +1,32 @@
+# Atlas del universo
+
+> Atlas visual e interactivo en español para explorar el sistema solar, los ocho planetas, la Luna, los eclipses visibles desde España y la observación del cielo nocturno, con guías prácticas de telescopios, prismáticos, apps y libros de astronomía.
+
+Sitio divulgativo gratuito, instalable como aplicación web. Datos de referencia contrastados con fuentes de la NASA y el Instituto Geográfico Nacional. Autoría: equipo de Atlas del universo.
+
+## Páginas principales
+
+- [Portada: Atlas del universo](https://algoico.github.io/atlas-del-universo/): experiencia interactiva con órbitas 3D, comparador de planetas, línea de tiempo de la exploración espacial y guía de observación.
+- [Mercurio](https://algoico.github.io/atlas-del-universo/planetas/mercurio/): Mercurio en datos: diámetro 4.879 km, año de 88 días terrestres, distancia al Sol 57,9 millones de km (0,39 UA). Qué es, curiosidades y cómo observarlo desde España.
+- [Venus](https://algoico.github.io/atlas-del-universo/planetas/venus/): Venus en datos: diámetro 12.104 km, año de 225 días terrestres, distancia al Sol 108,2 millones de km (0,72 UA). Qué es, curiosidades y cómo observarlo desde España.
+- [La tierra](https://algoico.github.io/atlas-del-universo/planetas/tierra/): La tierra en datos: diámetro 12.742 km, año de 365,25 días, distancia al Sol 149,6 millones de km (1 UA). Qué es, curiosidades y cómo observarlo desde España.
+- [Marte](https://algoico.github.io/atlas-del-universo/planetas/marte/): Marte en datos: diámetro 6.779 km, año de 687 días terrestres, distancia al Sol 227,9 millones de km (1,52 UA). Qué es, curiosidades y cómo observarlo desde España.
+- [Júpiter](https://algoico.github.io/atlas-del-universo/planetas/jupiter/): Júpiter en datos: diámetro 139.820 km, año de 11,9 años terrestres, distancia al Sol 778,5 millones de km (5,2 UA). Qué es, curiosidades y cómo observarlo desde España.
+- [Saturno](https://algoico.github.io/atlas-del-universo/planetas/saturno/): Saturno en datos: diámetro 116.460 km, año de 29,4 años terrestres, distancia al Sol 1.434 millones de km (9,58 UA). Qué es, curiosidades y cómo observarlo desde España.
+- [Urano](https://algoico.github.io/atlas-del-universo/planetas/urano/): Urano en datos: diámetro 50.724 km, año de 84 años terrestres, distancia al Sol 2.871 millones de km (19,2 UA). Qué es, curiosidades y cómo observarlo desde España.
+- [Neptuno](https://algoico.github.io/atlas-del-universo/planetas/neptuno/): Neptuno en datos: diámetro 49.244 km, año de 164,8 años terrestres, distancia al Sol 4.495 millones de km (30,1 UA). Qué es, curiosidades y cómo observarlo desde España.
+- [Planetas](https://algoico.github.io/atlas-del-universo/planetas/): Los ocho planetas comparados: diámetro, distancia al Sol, duración del año y lunas. Mercurio, Venus, Tierra, Marte, Júpiter, Saturno, Urano y Neptuno explicados.
+- [Sistema solar](https://algoico.github.io/atlas-del-universo/sistema-solar/): Qué es el sistema solar, el orden de los ocho planetas desde el Sol, el cinturón de asteroides y el de Kuiper, con tabla de datos y curiosidades.
+- [Cielo esta noche](https://algoico.github.io/atlas-del-universo/cielo-esta-noche/): Qué se puede ver en el cielo esta noche desde España: planetas visibles, la Luna, constelaciones por estación y lluvias de estrellas, sin telescopio.
+- [Fases de la Luna](https://algoico.github.io/atlas-del-universo/fases-de-la-luna/): Las ocho fases de la Luna en orden, cuánto dura el ciclo lunar de 29,5 días, por qué la Luna cambia de forma y cuándo se ve cada fase.
+- [Eclipses](https://algoico.github.io/atlas-del-universo/eclipses/): Próximos eclipses visibles desde España: total de Sol el 2 de agosto de 2027 en el sur y anular el 26 de enero de 2028. Fechas, seguridad y gafas homologadas.
+- [Telescopio para principiantes](https://algoico.github.io/atlas-del-universo/telescopio-para-principiantes/): Qué telescopio comprar para empezar en astronomía: apertura, tipos (Dobson, refractor, Maksutov), errores a evitar y recomendaciones según tu perfil y cielo.
+- [Prismáticos para astronomía](https://algoico.github.io/atlas-del-universo/prismaticos-astronomia/): Qué prismáticos comprar para astronomía: por qué los 10x50 son el estándar, qué significan los números, pupila de salida y qué se ve con ellos.
+- [Apps de astronomía](https://algoico.github.io/atlas-del-universo/mejores-apps-astronomia/): Las mejores aplicaciones de astronomía para Android y iPhone: Stellarium, SkySafari, Star Walk y Sky Tonight comparadas para identificar estrellas y planetas.
+- [Libros de astronomía](https://algoico.github.io/atlas-del-universo/libros-astronomia/): Los mejores libros de astronomía y divulgación del universo: Cosmos de Sagan, Breve historia del tiempo, Astrofísica para gente con prisa y guías del cielo.
+
+## Datos clave
+
+- Los ocho planetas en orden: Mercurio, Venus, Tierra, Marte, Júpiter, Saturno, Urano y Neptuno.
+- Próximo eclipse total de Sol en España: 2 de agosto de 2027 (sur peninsular, Ceuta y Melilla); eclipse anular el 26 de enero de 2028.
+- Recomendación de iniciación: prismáticos 10x50 y telescopio Dobson de 130-150 mm de apertura.

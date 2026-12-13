@@ -24,4 +24,13 @@ footer a{color:var(--muted)}</style></head><body>
 <main><h1>Esta página se ha perdido en el espacio</h1>
 <p class="lead">La dirección que buscas no existe o se ha movido. Vuelve al <a href="/atlas-del-universo/">Atlas del universo</a> o explora <a href="/atlas-del-universo/planetas/">los ocho planetas</a>.</p></main>
 <footer><p><a href="/atlas-del-universo/">Atlas del universo</a> · <a href="/atlas-del-universo/planetas/">Los ocho planetas</a> · <a href="/atlas-del-universo/sistema-solar/">Sistema solar</a> · <a href="/atlas-del-universo/fases-de-la-luna/">Fases de la Luna</a> · <a href="/atlas-del-universo/eclipses/">Eclipses</a> · <a href="/atlas-del-universo/prismaticos-astronomia/">Prismáticos</a> · <a href="/atlas-del-universo/mejores-apps-astronomia/">Apps de astronomía</a> · <a href="/atlas-del-universo/libros-astronomia/">Libros</a></p><p>Contenido divulgativo elaborado por el equipo de Atlas del universo con datos de referencia de la NASA y el Instituto Geográfico Nacional. Algunos enlaces son de afiliado de Amazon (ver aviso en cada guía).</p></footer>
-</body></html>
+<div id="atlas-share" style="position:fixed;right:16px;bottom:16px;z-index:9999">
+<button type="button" aria-label="Compartir esta página" style="background:#94d7ff;color:#07101e;border:0;border-radius:999px;padding:13px 20px;font:700 15px system-ui;box-shadow:0 8px 28px rgba(0,0,0,.45);cursor:pointer">↗ Compartir</button>
+</div>
+<script>
+document.querySelector('#atlas-share button').addEventListener('click',async()=>{
+ const data={title:document.title,text:'Atlas del universo: planetas, sistema solar y guía del cielo',url:location.href};
+ if(navigator.share){try{await navigator.share(data)}catch(e){}}
+ else{try{await navigator.clipboard.writeText(location.href);const b=document.querySelector('#atlas-share button');b.textContent='✓ Enlace copiado';setTimeout(()=>b.textContent='↗ Compartir',2000)}catch(e){prompt('Copia el enlace:',location.href)}}
+});
+</script></body></html>

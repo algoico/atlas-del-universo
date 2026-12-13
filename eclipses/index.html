@@ -65,5 +65,14 @@ footer a{color:var(--muted)}</style>
 <h2>Preguntas frecuentes</h2><details><summary>¿Cuándo es el próximo eclipse total de Sol en España?</summary><p>El 2 de agosto de 2027, con la franja de totalidad cruzando el sur peninsular, Ceuta y Melilla. Después habrá un anular el 26 de enero de 2028 y ningún otro total hasta 2053.</p></details><details><summary>¿Qué gafas necesito para ver un eclipse?</summary><p>Gafas de eclipse homologadas con certificación ISO 12312-2, sin daños. Las gafas de sol normales no protegen.</p></details><details><summary>¿Se puede mirar un eclipse anular sin gafas?</summary><p>No, nunca: en un eclipse anular siempre queda un anillo de Sol visible y es tan peligroso como mirar el Sol directamente.</p></details>
 </main>
 <footer><p><a href="../">Atlas del universo</a> · <a href="../planetas/">Los ocho planetas</a> · <a href="../sistema-solar/">Sistema solar</a> · <a href="../fases-de-la-luna/">Fases de la Luna</a> · <a href="../eclipses/">Eclipses</a> · <a href="../prismaticos-astronomia/">Prismáticos</a> · <a href="../mejores-apps-astronomia/">Apps de astronomía</a> · <a href="../libros-astronomia/">Libros</a></p><p>Contenido divulgativo elaborado por el equipo de Atlas del universo con datos de referencia de la NASA y el Instituto Geográfico Nacional. Algunos enlaces son de afiliado de Amazon (ver aviso en cada guía).</p></footer>
-</body>
+<div id="atlas-share" style="position:fixed;right:16px;bottom:16px;z-index:9999">
+<button type="button" aria-label="Compartir esta página" style="background:#94d7ff;color:#07101e;border:0;border-radius:999px;padding:13px 20px;font:700 15px system-ui;box-shadow:0 8px 28px rgba(0,0,0,.45);cursor:pointer">↗ Compartir</button>
+</div>
+<script>
+document.querySelector('#atlas-share button').addEventListener('click',async()=>{
+ const data={title:document.title,text:'Atlas del universo: planetas, sistema solar y guía del cielo',url:location.href};
+ if(navigator.share){try{await navigator.share(data)}catch(e){}}
+ else{try{await navigator.clipboard.writeText(location.href);const b=document.querySelector('#atlas-share button');b.textContent='✓ Enlace copiado';setTimeout(()=>b.textContent='↗ Compartir',2000)}catch(e){prompt('Copia el enlace:',location.href)}}
+});
+</script></body>
 </html>

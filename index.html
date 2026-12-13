@@ -526,5 +526,14 @@ document.querySelector('#clearData').onclick=()=>{if(confirm('¿Borrar favoritos
  }
  for(const p of document.querySelectorAll('#legal p'))p.textContent=p.textContent.replace('Los enlaces comerciales no incluyen un identificador de afiliado.','Los enlaces de Amazon incorporan el identificador de afiliado para atribuir compras.');
 })();
-</script><script>if('serviceWorker' in navigator){addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))}</script></body>
+</script><script>if('serviceWorker' in navigator){addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))}</script><div id="atlas-share" style="position:fixed;right:16px;bottom:16px;z-index:9999">
+<button type="button" aria-label="Compartir esta página" style="background:#94d7ff;color:#07101e;border:0;border-radius:999px;padding:13px 20px;font:700 15px system-ui;box-shadow:0 8px 28px rgba(0,0,0,.45);cursor:pointer">↗ Compartir</button>
+</div>
+<script>
+document.querySelector('#atlas-share button').addEventListener('click',async()=>{
+ const data={title:document.title,text:'Atlas del universo: planetas, sistema solar y guía del cielo',url:location.href};
+ if(navigator.share){try{await navigator.share(data)}catch(e){}}
+ else{try{await navigator.clipboard.writeText(location.href);const b=document.querySelector('#atlas-share button');b.textContent='✓ Enlace copiado';setTimeout(()=>b.textContent='↗ Compartir',2000)}catch(e){prompt('Copia el enlace:',location.href)}}
+});
+</script></body>
 </html>

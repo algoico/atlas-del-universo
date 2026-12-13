@@ -68,5 +68,14 @@ footer a{color:var(--muted)}</style>
 <h2>Preguntas frecuentes</h2><details><summary>¿Qué libro de astronomía leer primero?</summary><p>Astrofísica para gente con prisa, de Neil deGrasse Tyson, por breve y claro; o Cosmos, de Carl Sagan, si buscas el clásico que engancha.</p></details><details><summary>¿Hace falta saber física para leer divulgación astronómica?</summary><p>No. Los libros recomendados están escritos para público general, sin fórmulas o con las mínimas.</p></details><details><summary>¿Qué libro sirve para aprender constelaciones?</summary><p>Una guía de campo del cielo nocturno con mapas mensuales, combinada con una app de planetario para confirmar lo que ves.</p></details>
 </main>
 <footer><p><a href="../">Atlas del universo</a> · <a href="../planetas/">Los ocho planetas</a> · <a href="../sistema-solar/">Sistema solar</a> · <a href="../fases-de-la-luna/">Fases de la Luna</a> · <a href="../eclipses/">Eclipses</a> · <a href="../prismaticos-astronomia/">Prismáticos</a> · <a href="../mejores-apps-astronomia/">Apps de astronomía</a> · <a href="../libros-astronomia/">Libros</a></p><p>Contenido divulgativo elaborado por el equipo de Atlas del universo con datos de referencia de la NASA y el Instituto Geográfico Nacional. Algunos enlaces son de afiliado de Amazon (ver aviso en cada guía).</p></footer>
-</body>
+<div id="atlas-share" style="position:fixed;right:16px;bottom:16px;z-index:9999">
+<button type="button" aria-label="Compartir esta página" style="background:#94d7ff;color:#07101e;border:0;border-radius:999px;padding:13px 20px;font:700 15px system-ui;box-shadow:0 8px 28px rgba(0,0,0,.45);cursor:pointer">↗ Compartir</button>
+</div>
+<script>
+document.querySelector('#atlas-share button').addEventListener('click',async()=>{
+ const data={title:document.title,text:'Atlas del universo: planetas, sistema solar y guía del cielo',url:location.href};
+ if(navigator.share){try{await navigator.share(data)}catch(e){}}
+ else{try{await navigator.clipboard.writeText(location.href);const b=document.querySelector('#atlas-share button');b.textContent='✓ Enlace copiado';setTimeout(()=>b.textContent='↗ Compartir',2000)}catch(e){prompt('Copia el enlace:',location.href)}}
+});
+</script></body>
 </html>

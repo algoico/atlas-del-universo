@@ -30,3 +30,10 @@ Sitio divulgativo gratuito, instalable como aplicación web. Datos de referencia
 - Los ocho planetas en orden: Mercurio, Venus, Tierra, Marte, Júpiter, Saturno, Urano y Neptuno.
 - Próximo eclipse total de Sol en España: 2 de agosto de 2027 (sur peninsular, Ceuta y Melilla); eclipse anular el 26 de enero de 2028.
 - Recomendación de iniciación: prismáticos 10x50 y telescopio Dobson de 130-150 mm de apertura.
+
+## Información legal
+
+- [Aviso legal](https://algoico.github.io/atlas-del-universo/aviso-legal/)
+- [Privacidad](https://algoico.github.io/atlas-del-universo/privacidad/): sin registro, sin analítica y sin cookies.
+- [Cookies](https://algoico.github.io/atlas-del-universo/cookies/): no se instalan cookies; solo almacenamiento local funcional y caché técnica.
+- [Afiliación](https://algoico.github.io/atlas-del-universo/afiliacion/): participación en Amazon Afiliados, comisión sin coste extra para el comprador.

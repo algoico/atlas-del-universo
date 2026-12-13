@@ -127,3 +127,34 @@ img{max-width:100%;height:auto;border-radius:16px}
 .orb-sol{animation:flota 7s ease-in-out infinite,brilloSol 5s ease-in-out infinite}
 @keyframes brilloSol{0%,100%{box-shadow:0 0 70px rgba(255,180,90,.45)}50%{box-shadow:0 0 120px rgba(255,180,90,.75)}}
 @media(prefers-reduced-motion:reduce){.hero-foto img,.orb{animation:none!important}}
+/* Explorar visual: tarjetas con foto, poca letra */
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.explora-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:24px}
+.mundo-card{position:relative;display:block;border-radius:24px;overflow:hidden;min-height:300px;color:#fff;text-decoration:none;border:1px solid var(--line);isolation:isolate;transition:transform .25s,box-shadow .25s,border-color .25s}
+.mundo-card:hover{transform:translateY(-6px);border-color:rgba(148,215,255,.65);box-shadow:0 26px 60px rgba(0,0,0,.55);color:#fff}
+.mundo-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .6s ease}
+.mundo-card:hover img{transform:scale(1.07)}
+.mundo-card::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(4,8,20,.05) 30%,rgba(4,8,20,.88) 82%)}
+.mundo-body{position:absolute;left:0;right:0;bottom:0;padding:20px}
+.mundo-body h3{margin:0 0 4px;font-size:1.7rem;line-height:1.05;text-shadow:0 2px 14px rgba(0,0,0,.7)}
+.mundo-hook{margin:0 0 12px;color:#e6edfb;font-size:.98rem;text-shadow:0 1px 8px rgba(0,0,0,.8)}
+.pills{display:flex;flex-wrap:wrap;gap:7px}
+.pill{background:rgba(10,16,36,.72);border:1px solid rgba(195,211,255,.45);backdrop-filter:blur(6px);border-radius:999px;padding:4px 11px;font-size:.8rem;font-weight:700}
+.pill b{color:var(--orange)}
+.mundo-cta{display:inline-block;margin-top:13px;font-weight:850;color:#aee1ff}
+.credito-foto{color:var(--muted);font-size:.8rem;margin-top:12px}
+.timeline{display:flex;gap:14px;overflow-x:auto;padding:8px 2px 18px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.tl-card{flex:0 0 190px;scroll-snap-align:start;background:linear-gradient(160deg,#16213f,#0b1021);border:1px solid var(--line);border-radius:20px;padding:20px;transition:transform .25s,border-color .25s}
+.tl-card:hover{transform:translateY(-4px);border-color:rgba(255,195,125,.6)}
+.tl-card .ano{display:block;font-size:2.1rem;font-weight:900;color:var(--orange);line-height:1}
+.tl-card p{margin:10px 0 0;color:#d5def2;font-size:.95rem}
+#explorar details,#guias-atlas details{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin:10px 0}
+#explorar summary{cursor:pointer;font-weight:750}
+.destacado{background-size:cover!important;background-position:center!important}
+.destacado::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,8,20,.25),rgba(4,8,20,.9));z-index:0}
+.destacado>*{position:relative;z-index:1}
+.guia-foto{min-height:250px}
+@media(max-width:640px){.mundo-card{min-height:260px}.explora-grid{grid-template-columns:1fr 1fr;gap:12px}.mundo-body{padding:14px}.mundo-body h3{font-size:1.3rem}.mundo-hook{font-size:.88rem}}
+@media(max-width:430px){.explora-grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.mundo-card img,.mundo-card,.tl-card{transition:none!important}.mundo-card:hover img{transform:none}}
+

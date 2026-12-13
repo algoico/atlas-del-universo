@@ -113,3 +113,17 @@ img{max-width:100%;height:auto;border-radius:16px}
  td:first-child{width:auto}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+
+/* Fotos y animaciones */
+.hero-foto{margin:26px 0;border:1px solid var(--line);border-radius:24px;overflow:hidden;background:#000;box-shadow:var(--shadow)}
+.hero-foto img{display:block;width:100%;max-height:460px;object-fit:cover;animation:fotoZoom 14s ease-in-out infinite alternate}
+.hero-foto figcaption{padding:12px 18px;color:var(--muted);font-size:.88rem;background:var(--panel-solid)}
+@keyframes fotoZoom{from{transform:scale(1)}to{transform:scale(1.06)}}
+.card-foto{display:block;width:100%;height:130px;object-fit:cover;border-radius:14px;margin-bottom:12px}
+.orb{animation:flota 7s ease-in-out infinite}
+@keyframes flota{0%,100%{margin-top:0}50%{margin-top:-14px}}
+.orb-luna{animation:flota 7s ease-in-out infinite,faseLuna 9s ease-in-out infinite}
+@keyframes faseLuna{0%,100%{filter:brightness(1)}50%{filter:brightness(.72)}}
+.orb-sol{animation:flota 7s ease-in-out infinite,brilloSol 5s ease-in-out infinite}
+@keyframes brilloSol{0%,100%{box-shadow:0 0 70px rgba(255,180,90,.45)}50%{box-shadow:0 0 120px rgba(255,180,90,.75)}}
+@media(prefers-reduced-motion:reduce){.hero-foto img,.orb{animation:none!important}}

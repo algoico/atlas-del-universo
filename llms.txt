@@ -19,6 +19,7 @@ Sitio divulgativo gratuito, instalable como aplicación web. Datos de referencia
 - [Sistema solar](https://algoico.github.io/atlas-del-universo/sistema-solar/): Qué es el sistema solar, el orden de los ocho planetas desde el Sol, el cinturón de asteroides y el de Kuiper, con tabla de datos y curiosidades.
 - [Cielo esta noche](https://algoico.github.io/atlas-del-universo/cielo-esta-noche/): Qué se puede ver en el cielo esta noche desde España: planetas visibles, la Luna, constelaciones por estación y lluvias de estrellas, sin telescopio.
 - [Fases de la Luna](https://algoico.github.io/atlas-del-universo/fases-de-la-luna/): Las ocho fases de la Luna en orden, cuánto dura el ciclo lunar de 29,5 días, por qué la Luna cambia de forma y cuándo se ve cada fase.
+- [Luna llena](https://algoico.github.io/atlas-del-universo/luna-llena/): Cuándo es la próxima luna llena (24 de diciembre de 2026 a las 02:28 hora peninsular, Luna Fría y superluna) y calendario completo de lunas llenas de 2027 con fecha, hora y nombre tradicional.
 - [Eclipses](https://algoico.github.io/atlas-del-universo/eclipses/): Próximos eclipses visibles desde España: total de Sol el 2 de agosto de 2027 en el sur y anular el 26 de enero de 2028. Fechas, seguridad y gafas homologadas.
 - [Telescopio para principiantes](https://algoico.github.io/atlas-del-universo/telescopio-para-principiantes/): Qué telescopio comprar para empezar en astronomía: apertura, tipos (Dobson, refractor, Maksutov), errores a evitar y recomendaciones según tu perfil y cielo.
 - [Prismáticos para astronomía](https://algoico.github.io/atlas-del-universo/prismaticos-astronomia/): Qué prismáticos comprar para astronomía: por qué los 10x50 son el estándar, qué significan los números, pupila de salida y qué se ve con ellos.
@@ -28,6 +29,7 @@ Sitio divulgativo gratuito, instalable como aplicación web. Datos de referencia
 ## Datos clave
 
 - Los ocho planetas en orden: Mercurio, Venus, Tierra, Marte, Júpiter, Saturno, Urano y Neptuno.
+- Próxima luna llena: 24 de diciembre de 2026 a las 02:28 hora peninsular (Luna Fría, superluna); siguiente, 22 de enero de 2027.
 - Próximo eclipse total de Sol en España: 2 de agosto de 2027 (sur peninsular, Ceuta y Melilla); eclipse anular el 26 de enero de 2028.
 - Recomendación de iniciación: prismáticos 10x50 y telescopio Dobson de 130-150 mm de apertura.
 

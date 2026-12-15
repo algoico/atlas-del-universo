@@ -26,6 +26,10 @@ Sitio divulgativo gratuito, instalable como aplicación web. Datos de referencia
 - [Apps de astronomía](https://algoico.github.io/atlas-del-universo/mejores-apps-astronomia/): Las mejores aplicaciones de astronomía para Android y iPhone: Stellarium, SkySafari, Star Walk y Sky Tonight comparadas para identificar estrellas y planetas.
 - [Libros de astronomía](https://algoico.github.io/atlas-del-universo/libros-astronomia/): Los mejores libros de astronomía y divulgación del universo: Cosmos de Sagan, Breve historia del tiempo, Astrofísica para gente con prisa y guías del cielo.
 
+## Canal de vídeo
+
+- [YouTube: Atlas del universo](https://www.youtube.com/@atlasdeluniversoes): vídeos cortos de planetas, eclipses y el cielo de esta noche.
+
 ## Datos clave
 
 - Los ocho planetas en orden: Mercurio, Venus, Tierra, Marte, Júpiter, Saturno, Urano y Neptuno.

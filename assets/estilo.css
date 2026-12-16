@@ -167,3 +167,5 @@ img{max-width:100%;height:auto;border-radius:16px}
 .yt-banda .yt-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:0}
 .yt-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:64px;height:64px;border-radius:50%;background:rgba(255,0,51,.92);color:#fff;display:flex;align-items:center;justify-content:center;font-size:26px;box-shadow:0 10px 30px rgba(0,0,0,.45)}
 @media(max-width:700px){.yt-banda{grid-template-columns:1fr}.yt-banda .yt-foto{min-height:200px}}
+
+.yt-top{display:inline-flex;align-items:center;gap:9px;font-weight:800;font-size:.88rem}.yt-top-foto{position:relative;display:block;width:72px;height:44px;border-radius:10px;overflow:hidden;border:1px solid var(--line)}.yt-top-foto img{width:100%;height:100%;object-fit:cover;display:block}.yt-top-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:26px;height:26px;border-radius:50%;background:rgba(255,0,51,.92);color:#fff;display:flex;align-items:center;justify-content:center;font-size:11px}@media(max-width:700px){.yt-top span:last-child{display:none}.yt-top-foto{width:58px;height:38px}}
